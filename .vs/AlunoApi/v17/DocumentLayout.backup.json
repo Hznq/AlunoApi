@@ -1,0 +1,105 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\24054\\source\\repos\\AlunoApi\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{57DA09A0-0BA6-45C6-8E4F-3B01313DECC0}|AlunoApi\\AlunoApi.csproj|c:\\users\\24054\\source\\repos\\alunoapi\\alunoapi\\controllers\\alunocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{57DA09A0-0BA6-45C6-8E4F-3B01313DECC0}|AlunoApi\\AlunoApi.csproj|solutionrelative:alunoapi\\controllers\\alunocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{57DA09A0-0BA6-45C6-8E4F-3B01313DECC0}|AlunoApi\\AlunoApi.csproj|c:\\users\\24054\\source\\repos\\alunoapi\\alunoapi\\alunoapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{57DA09A0-0BA6-45C6-8E4F-3B01313DECC0}|AlunoApi\\AlunoApi.csproj|solutionrelative:alunoapi\\alunoapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{57DA09A0-0BA6-45C6-8E4F-3B01313DECC0}|AlunoApi\\AlunoApi.csproj|c:\\users\\24054\\source\\repos\\alunoapi\\alunoapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{57DA09A0-0BA6-45C6-8E4F-3B01313DECC0}|AlunoApi\\AlunoApi.csproj|solutionrelative:alunoapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{57DA09A0-0BA6-45C6-8E4F-3B01313DECC0}|AlunoApi\\AlunoApi.csproj|c:\\users\\24054\\source\\repos\\alunoapi\\alunoapi\\models\\alunos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{57DA09A0-0BA6-45C6-8E4F-3B01313DECC0}|AlunoApi\\AlunoApi.csproj|solutionrelative:alunoapi\\models\\alunos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{57DA09A0-0BA6-45C6-8E4F-3B01313DECC0}|AlunoApi\\AlunoApi.csproj|c:\\users\\24054\\source\\repos\\alunoapi\\alunoapi\\models\\base.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{57DA09A0-0BA6-45C6-8E4F-3B01313DECC0}|AlunoApi\\AlunoApi.csproj|solutionrelative:alunoapi\\models\\base.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AlunoController.cs",
+              "DocumentMoniker": "C:\\Users\\24054\\source\\repos\\AlunoApi\\AlunoApi\\Controllers\\AlunoController.cs",
+              "RelativeDocumentMoniker": "AlunoApi\\Controllers\\AlunoController.cs",
+              "ToolTip": "C:\\Users\\24054\\source\\repos\\AlunoApi\\AlunoApi\\Controllers\\AlunoController.cs",
+              "RelativeToolTip": "AlunoApi\\Controllers\\AlunoController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-04T11:37:47.067Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\24054\\source\\repos\\AlunoApi\\AlunoApi\\Program.cs",
+              "RelativeDocumentMoniker": "AlunoApi\\Program.cs",
+              "ToolTip": "C:\\Users\\24054\\source\\repos\\AlunoApi\\AlunoApi\\Program.cs",
+              "RelativeToolTip": "AlunoApi\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAACvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-04T11:30:15.98Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Base.cs",
+              "DocumentMoniker": "C:\\Users\\24054\\source\\repos\\AlunoApi\\AlunoApi\\Models\\Base.cs",
+              "RelativeDocumentMoniker": "AlunoApi\\Models\\Base.cs",
+              "ToolTip": "C:\\Users\\24054\\source\\repos\\AlunoApi\\AlunoApi\\Models\\Base.cs",
+              "RelativeToolTip": "AlunoApi\\Models\\Base.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-04T11:19:59.512Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Alunos.cs",
+              "DocumentMoniker": "C:\\Users\\24054\\source\\repos\\AlunoApi\\AlunoApi\\Models\\Alunos.cs",
+              "RelativeDocumentMoniker": "AlunoApi\\Models\\Alunos.cs",
+              "ToolTip": "C:\\Users\\24054\\source\\repos\\AlunoApi\\AlunoApi\\Models\\Alunos.cs",
+              "RelativeToolTip": "AlunoApi\\Models\\Alunos.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAAAAQAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-04T11:10:29.974Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AlunoApi",
+              "DocumentMoniker": "C:\\Users\\24054\\source\\repos\\AlunoApi\\AlunoApi\\AlunoApi.csproj",
+              "RelativeDocumentMoniker": "AlunoApi\\AlunoApi.csproj",
+              "ToolTip": "C:\\Users\\24054\\source\\repos\\AlunoApi\\AlunoApi\\AlunoApi.csproj",
+              "RelativeToolTip": "AlunoApi\\AlunoApi.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-08-04T11:09:19.134Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
